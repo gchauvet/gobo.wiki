@@ -1,4 +1,4 @@
-## This package consists of fourteen Eiffel libraries:
+### This package consists of fourteen Eiffel libraries:
 
 + Gobo Eiffel Argument Library
 + Gobo Eiffel Kernel Library
@@ -15,7 +15,7 @@
 + Gobo Eiffel Utility Library
 + Gobo Eiffel XML Library
 
-## And nine utilities:
+### And nine utilities:
 
 + Gobo Eiffel Compiler (gec)
 + Gobo Eiffel Ant (geant)
