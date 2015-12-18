@@ -1,4 +1,4 @@
-### Gobo Eiffel, version 3.9
+# Gobo Eiffel
 
 One of the main concerns of Gobo Eiffel is to provide you with Eiffel libraries and tools that are portable across various Eiffel compilers available on the market. That way, you can still use your favorite Eiffel compiler while taking advantage of the goodies included in this package.
 
